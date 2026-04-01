@@ -1,0 +1,17 @@
+# VPS snapshot (if any exist here)
+vps-*/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+dist/
+
+# Secrets
+*.secret
+*.token
+
+# Editor
+.vscode/
+.idea/
